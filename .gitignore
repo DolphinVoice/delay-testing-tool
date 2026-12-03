@@ -1,0 +1,12 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+.DS_Store
